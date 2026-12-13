@@ -1,12 +1,5 @@
 [
   {
-    "date_utc": "2026-09-13",
-    "asset": "USDC",
-    "close_usd": 0.9997138085809653,
-    "source": "https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90",
-    "method": "Last sampled USD observation per completed UTC day; not exchange OHLC"
-  },
-  {
     "date_utc": "2026-09-14",
     "asset": "USDC",
     "close_usd": 0.999900389984458,
@@ -630,10 +623,10 @@
     "method": "Last sampled USD observation per completed UTC day; not exchange OHLC"
   },
   {
-    "date_utc": "2026-09-13",
-    "asset": "USDT",
-    "close_usd": 0.9995489453724741,
-    "source": "https://api.coingecko.com/api/v3/coins/tether/market_chart?vs_currency=usd&days=90",
+    "date_utc": "2026-12-12",
+    "asset": "USDC",
+    "close_usd": 0.999895483706994,
+    "source": "https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90",
     "method": "Last sampled USD observation per completed UTC day; not exchange OHLC"
   },
   {
@@ -1256,6 +1249,13 @@
     "date_utc": "2026-12-11",
     "asset": "USDT",
     "close_usd": 0.9994120501433649,
+    "source": "https://api.coingecko.com/api/v3/coins/tether/market_chart?vs_currency=usd&days=90",
+    "method": "Last sampled USD observation per completed UTC day; not exchange OHLC"
+  },
+  {
+    "date_utc": "2026-12-12",
+    "asset": "USDT",
+    "close_usd": 0.9997493543905869,
     "source": "https://api.coingecko.com/api/v3/coins/tether/market_chart?vs_currency=usd&days=90",
     "method": "Last sampled USD observation per completed UTC day; not exchange OHLC"
   }
