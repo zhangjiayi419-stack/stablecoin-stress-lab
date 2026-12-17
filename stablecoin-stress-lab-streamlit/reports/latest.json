@@ -1,124 +1,124 @@
 {
   "facts": {
-    "generated_at_utc": "2026-12-16T12:26:42.780807+00:00",
+    "generated_at_utc": "2026-12-17T07:19:24.912090+00:00",
     "assets": [
       {
         "asset": "USDC",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "observations": 90,
-        "latest_usd": 0.9995373685100947,
-        "deviation_bps": -4.6263148990532965,
+        "latest_usd": 0.9995465802575749,
+        "deviation_bps": -4.534197424250763,
         "model": "AR(1), phi constrained to [-0.98, 0.98], last 90 daily USD observations",
-        "phi": 0.6018129265252197,
+        "phi": 0.6044994222252702,
         "forecast": [
           {
-            "date_utc": "2026-12-16",
-            "forecast_usd": 0.9995895162477274,
-            "lower_90": 0.9992065859808953,
-            "upper_90": 0.9997973218229589
-          },
-          {
             "date_utc": "2026-12-17",
-            "forecast_usd": 0.9996208994303238,
-            "lower_90": 0.9992735340550938,
-            "upper_90": 0.9998951030739001
+            "forecast_usd": 0.999592608616265,
+            "lower_90": 0.9992529813162826,
+            "upper_90": 0.9998001453124935
           },
           {
             "date_utc": "2026-12-18",
-            "forecast_usd": 0.9996397862352859,
-            "lower_90": 0.9992783659818507,
-            "upper_90": 0.9999539337205218
+            "forecast_usd": 0.9996204327324991,
+            "lower_90": 0.9992586739162248,
+            "upper_90": 0.9999080791461769
           },
           {
             "date_utc": "2026-12-19",
-            "forecast_usd": 0.9996511525586529,
-            "lower_90": 0.9992973999412664,
-            "upper_90": 0.9999430679803817
+            "forecast_usd": 0.9996372523946866,
+            "lower_90": 0.9992947527152926,
+            "upper_90": 0.9999351840561262
           },
           {
             "date_utc": "2026-12-20",
-            "forecast_usd": 0.9996579929589822,
-            "lower_90": 0.9993044956139137,
-            "upper_90": 0.9999750662891201
+            "forecast_usd": 0.999647419870761,
+            "lower_90": 0.9993223572037234,
+            "upper_90": 0.9999515894242745
           },
           {
             "date_utc": "2026-12-21",
-            "forecast_usd": 0.9996621096003229,
-            "lower_90": 0.9993229851306336,
-            "upper_90": 0.9999757862456173
+            "forecast_usd": 0.9996535661041734,
+            "lower_90": 0.9992886296715525,
+            "upper_90": 0.9999731589781432
           },
           {
             "date_utc": "2026-12-22",
-            "forecast_usd": 0.9996645870482956,
-            "lower_90": 0.9993155644317007,
-            "upper_90": 0.9999424221183949
+            "forecast_usd": 0.9996572814987201,
+            "lower_90": 0.9993260340933753,
+            "upper_90": 0.9999706736505303
+          },
+          {
+            "date_utc": "2026-12-23",
+            "forecast_usd": 0.9996595274525769,
+            "lower_90": 0.9993090693661933,
+            "upper_90": 0.999961824298263
           }
         ],
         "validation": {
           "horizon_days": 1,
           "n": 60,
-          "mae_usd": 0.00014935944351455918,
-          "persistence_mae_usd": 0.00015958415356991383
+          "mae_usd": 0.00014867850386506286,
+          "persistence_mae_usd": 0.00015889451051640893
         },
         "limitations": "90% residual-bootstrap model interval, conditional on fitted parameters; not calibrated depeg probabilities. Regime changes, liquidity and issuer fundamentals are excluded."
       },
       {
         "asset": "USDT",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "observations": 90,
-        "latest_usd": 0.9989786340867748,
-        "deviation_bps": -10.21365913225214,
+        "latest_usd": 0.9990067013024657,
+        "deviation_bps": -9.932986975342839,
         "model": "AR(1), phi constrained to [-0.98, 0.98], last 90 daily USD observations",
-        "phi": 0.7444535651480936,
+        "phi": 0.7449449690050095,
         "forecast": [
           {
-            "date_utc": "2026-12-16",
-            "forecast_usd": 0.9990534978119011,
-            "lower_90": 0.9985800952941449,
-            "upper_90": 0.9994627767654636
-          },
-          {
             "date_utc": "2026-12-17",
-            "forecast_usd": 0.9991092303789717,
-            "lower_90": 0.998558916516354,
-            "upper_90": 0.9995644230112385
+            "forecast_usd": 0.9990688501885234,
+            "lower_90": 0.9985975179681028,
+            "upper_90": 0.9994131755199872
           },
           {
             "date_utc": "2026-12-18",
-            "forecast_usd": 0.9991507206872223,
-            "lower_90": 0.9985766452218191,
-            "upper_90": 0.9996552557658626
+            "forecast_usd": 0.9991151476885214,
+            "lower_90": 0.9985564915666213,
+            "upper_90": 0.9995855764164633
           },
           {
             "date_utc": "2026-12-19",
-            "forecast_usd": 0.9991816082951186,
-            "lower_90": 0.998554311503511,
-            "upper_90": 0.9997136292675578
+            "forecast_usd": 0.9991496367782224,
+            "lower_90": 0.9985292010940641,
+            "upper_90": 0.9996575903276201
           },
           {
             "date_utc": "2026-12-20",
-            "forecast_usd": 0.9992046026849358,
-            "lower_90": 0.9985720026499701,
-            "upper_90": 0.9997641366603149
+            "forecast_usd": 0.9991753292520807,
+            "lower_90": 0.998588881543949,
+            "upper_90": 0.9996879712249408
           },
           {
             "date_utc": "2026-12-21",
-            "forecast_usd": 0.9992217209404137,
-            "lower_90": 0.9986139576663068,
-            "upper_90": 0.9997893752757628
+            "forecast_usd": 0.9991944687312229,
+            "lower_90": 0.9986115323303838,
+            "upper_90": 0.9997349486609319
           },
           {
             "date_utc": "2026-12-22",
-            "forecast_usd": 0.9992344646867333,
-            "lower_90": 0.9985855180630454,
-            "upper_90": 0.9997906093773435
+            "forecast_usd": 0.9992087265899191,
+            "lower_90": 0.9986189005936881,
+            "upper_90": 0.9997635227437328
+          },
+          {
+            "date_utc": "2026-12-23",
+            "forecast_usd": 0.9992193479100236,
+            "lower_90": 0.9986304127758485,
+            "upper_90": 0.9997463524091907
           }
         ],
         "validation": {
           "horizon_days": 1,
           "n": 60,
-          "mae_usd": 0.0002223131336522614,
-          "persistence_mae_usd": 0.0002456677727655177
+          "mae_usd": 0.00022275333253863884,
+          "persistence_mae_usd": 0.0002455658184541391
         },
         "limitations": "90% residual-bootstrap model interval, conditional on fitted parameters; not calibrated depeg probabilities. Regime changes, liquidity and issuer fundamentals are excluded."
       }
@@ -131,6 +131,6 @@
     "data_age_days": 1,
     "status": "current"
   },
-  "markdown": "# Stablecoin Daily Data Brief \u2014 2026-12-15 UTC\n\n**Template-generated statistical brief; not LLM-generated.**\n\nData as of 2026-12-15; generated at 2026-12-16T12:26:42.780807+00:00.\nLLM status: Set DASHSCOPE_API_KEY on the server before generating a brief.\n\n## Market snapshot and outlook\n### USDC\nLatest sampled USD price: $0.999537; deviation from $1: -4.63 bps.\nSeven-day AR(1) baseline: $0.999665; conditional 90% model interval: $0.999316\u2013$0.999942.\nOne-day chronological validation (60 observations): AR(1) MAE $0.000149; persistence MAE $0.000160.\n\n### USDT\nLatest sampled USD price: $0.998979; deviation from $1: -10.21 bps.\nSeven-day AR(1) baseline: $0.999234; conditional 90% model interval: $0.998586\u2013$0.999791.\nOne-day chronological validation (60 observations): AR(1) MAE $0.000222; persistence MAE $0.000246.\n\n## Limitations\nDaily sampled USD prices only; no current news, reserves or liquidity feed. Multi-day intervals are not independently validated and are not calibrated depeg probabilities. This research baseline does not establish investment performance.\n\n## Sources\n- https://api.coingecko.com/api/v3/coins/tether/market_chart?vs_currency=usd&days=90\n- https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90",
+  "markdown": "# Stablecoin Daily Data Brief \u2014 2026-12-16 UTC\n\n**Template-generated statistical brief; not LLM-generated.**\n\nData as of 2026-12-16; generated at 2026-12-17T07:19:24.912090+00:00.\nLLM status: Set DASHSCOPE_API_KEY on the server before generating a brief.\n\n## Market snapshot and outlook\n### USDC\nLatest sampled USD price: $0.999547; deviation from $1: -4.53 bps.\nSeven-day AR(1) baseline: $0.999660; conditional 90% model interval: $0.999309\u2013$0.999962.\nOne-day chronological validation (60 observations): AR(1) MAE $0.000149; persistence MAE $0.000159.\n\n### USDT\nLatest sampled USD price: $0.999007; deviation from $1: -9.93 bps.\nSeven-day AR(1) baseline: $0.999219; conditional 90% model interval: $0.998630\u2013$0.999746.\nOne-day chronological validation (60 observations): AR(1) MAE $0.000223; persistence MAE $0.000246.\n\n## Limitations\nDaily sampled USD prices only; no current news, reserves or liquidity feed. Multi-day intervals are not independently validated and are not calibrated depeg probabilities. This research baseline does not establish investment performance.\n\n## Sources\n- https://api.coingecko.com/api/v3/coins/tether/market_chart?vs_currency=usd&days=90\n- https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90",
   "llm_status": "Set DASHSCOPE_API_KEY on the server before generating a brief."
 }
